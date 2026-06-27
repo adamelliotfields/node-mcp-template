@@ -1,0 +1,35 @@
+{
+  "private": true,
+  "name": "node-mcp-template",
+  "description": "Template for stdio and HTTP Model Context Protocol servers.",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "mcp-inspector",
+    "check": "tsgo -p .",
+    "lint": "biome ci .",
+    "lint:fix": "biome check --fix .",
+    "test": "node --test test/*.test.ts",
+    "build": "rolldown -c",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.0.0-alpha.3",
+    "@modelcontextprotocol/hono": "2.0.0-alpha.3",
+    "@modelcontextprotocol/inspector": "0.22.0",
+    "@modelcontextprotocol/server": "2.0.0-alpha.3",
+    "hono": "^4",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2",
+    "@tsconfig/node-lts": "^24",
+    "@types/node": "^26",
+    "@typescript/native-preview": "latest",
+    "rimraf": "^6",
+    "rolldown": "^1"
+  },
+  "peerDependencies": {
+    "@cfworker/json-schema": "^4"
+  }
+}

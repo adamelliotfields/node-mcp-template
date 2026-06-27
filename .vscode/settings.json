@@ -1,0 +1,30 @@
+{
+  "editor.rulers": [100],
+  "js/ts.experimental.useTsgo": true,
+  "typescript.native-preview.tsdk": "node_modules/@typescript/native-preview",
+
+  "files.exclude": {
+    "dist/**": true,
+    "node_modules/**": true
+  },
+  "files.watcherExclude": {
+    "dist/**": true,
+    "node_modules/**": true
+  },
+
+  "[javascript][typescript]": {
+    "editor.codeActionsOnSave": {
+      "source.fixAll.biome": "explicit",
+      "source.organizeImports.biome": "explicit"
+    },
+    "editor.defaultFormatter": "biomejs.biome",
+    "editor.formatOnSave": true
+  },
+  "[json][jsonc]": {
+    "editor.codeActionsOnSave": {
+      "source.fixAll.biome": "explicit"
+    },
+    "editor.defaultFormatter": "biomejs.biome",
+    "editor.formatOnSave": true
+  }
+}
